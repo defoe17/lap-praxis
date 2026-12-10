@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Praxisnahe Online-Vorbereitung auf die Lehrabschlussprüfung in E-Commerce, Medien und Reisebüro.">
+<title>Kurs anfragen | LAP Praxis</title>
+<link rel="stylesheet" href="/styles.css">
+
+<script type="module" src="/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt</a>
+<header><nav class="wrap nav" aria-label="Hauptnavigation">
+<a class="brand" href="/">LAP Praxis</a>
+<div class="links"><a href="/#kurse">Kurse</a><a href="/probeaufgaben.html">Probeaufgaben</a><a href="/termine.html">Termine &amp; Preise</a></div>
+<a class="button outline" href="/#betriebe">Für Lehrbetriebe</a>
+</nav></header>
+<main id="main"><section class="wrap section detail form-grid" id="anfrage">
+<div><h1>Frag deinen Kurs an</h1><p>Erzähl uns kurz, was du für deine LAP brauchst. Die Anfrage ist unverbindlich.</p></div>
+<form id="request-form">
+<div class="fields">
+<label>Ich frage an als<select name="role" required><option value="lehrling">Lehrling</option><option value="betrieb">Ausbildungsbetrieb</option></select></label>
+<label>Lehrberuf<select name="course" required><option value="">Bitte auswählen</option><option value="medien">Medienfachmann / Medienfachfrau</option><option value="ecommerce">E-Commerce-Kaufmann / E-Commerce-Kauffrau</option><option value="reisebuero">Reisebürokaufmann / Reisebürokauffrau</option></select></label>
+<label>Kursformat<select name="format"><option value="">Noch offen</option><option value="gruppe">Online-Training</option><option value="simulation">Prüfungssimulation</option><option value="einzel">Einzelcoaching</option></select></label>
+<label>Name <input name="name" autocomplete="name" required minlength="2" maxlength="120"></label>
+<label>E-Mail <input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+<label id="company-field" hidden>Betrieb <input name="company" autocomplete="organization" maxlength="160" disabled></label>
+</div>
+<label>Was möchtest du uns mitgeben? <textarea name="message" rows="4" maxlength="2000"></textarea></label>
+<div class="trap" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+<button class="button" type="submit">Anfrage senden ↗</button>
+<p id="status" role="status"></p>
+</form>
+</section></main><footer><div class="wrap"><a class="brand" href="/">LAP Praxis</a></div></footer></body></html>

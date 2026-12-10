@@ -9,14 +9,14 @@ function updateCompany() {
   fields.company.disabled = !isBusiness;
   fields.company.required = isBusiness;
 }
-document.querySelectorAll('[data-course], [data-format], [data-role]').forEach((link) => {
-  link.addEventListener('click', () => {
-    for (const [field, value] of Object.entries(link.dataset)) {
-      fields.namedItem(field).value = value;
-    }
-    updateCompany();
-  });
-});
+const params = new URLSearchParams(location.search);
+for (const name of ['role', 'course', 'format']) {
+  const field = fields.namedItem(name);
+  const value = params.get(name);
+  if (Array.from(field.options).some((option) => option.value === value)) {
+    field.value = value;
+  }
+}
 fields.role.addEventListener('change', updateCompany);
 updateCompany();
 form.addEventListener('submit', async (event) => {
