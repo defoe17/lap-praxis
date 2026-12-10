@@ -82,3 +82,16 @@ button:disabled { opacity:.6; cursor:wait; }
 }
 @media(max-width:450px) { .fields { grid-template-columns:1fr; } }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+
+.brand.brand-logo {
+  display:block;
+  flex:none;
+  width:clamp(128px,18vw,195px);
+  aspect-ratio:1128 / 472;
+  overflow:hidden;
+  padding:0;
+  background:url("/images/lap-praxis-logo.png") center 48.7% / 128.37% auto no-repeat;
+  mix-blend-mode:multiply;
+}
+.brand.brand-logo::after { content:none; }
+footer .brand-logo { width:150px; }
