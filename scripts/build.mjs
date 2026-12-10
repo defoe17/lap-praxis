@@ -1,0 +1,4 @@
+import { copyFile, cp, mkdir } from 'node:fs/promises';
+await mkdir('dist', { recursive: true });
+await cp('public', 'dist', { recursive: true });
+await copyFile('index.html', 'dist/index.html');
