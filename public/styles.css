@@ -90,7 +90,7 @@ button:disabled { opacity:.6; cursor:wait; }
   aspect-ratio:1128 / 472;
   overflow:hidden;
   padding:0;
-  background:url("/images/lap-praxis-logo.png") center 48.7% / 128.37% auto no-repeat;
+  background: url("/images/lap-praxis-logo.png") center / contain no-repeat;
   mix-blend-mode:multiply;
 }
 .brand.brand-logo::after { content:none; }
